@@ -1,0 +1,27 @@
+LTspice 24.1.5 for Windows
+Circuit: Draft1.net
+Start Time: Mon Oct 26 16:43:48 2026
+    --- Expanded Netlist ---
+R2 N003 0 R=10000
+Q1 N002 N003 N004 0 NPN 
+R3 N001 N002 R=1800
+R4 N004 N005 R=100
+R5 N005 0 R=1900
+V1 N001 0 DC=5.2
+R1 N001 N003 R=10000
+.model NPN NPN()
+
+.end
+
+solver = Normal
+Maximum thread count: 20
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 0.058 seconds.
+
+Files loaded:
+Draft1.net
+standard.bjt
+

@@ -1,0 +1,32 @@
+LTspice 24.1.5 for Windows
+Circuit: c1.net
+Start Time: Mon Oct 26 16:39:07 2026
+    --- Expanded Netlist ---
+R2 N003 0 R=5000
+R3 N001 N002 R=440
+R4 N006 N008 R=1000
+Q1 N004 0 N006 0 PNP 
+Q2 N004 N003 N002 0 PNP 
+V1 N001 0 DC=10
+R5 N007 0 R=1000000000000
+R1 N001 N003 R=5000
+V2 N008 0 DC=-10
+V3 N005 0 SINE=(0,0.001,1000)
+C1 N005 N004 CAPACITANCE=0.001
+C2 N007 N006 CAPACITANCE=9.999999999999999e-05
+.model PNP PNP()
+
+.end
+
+solver = Normal
+Maximum thread count: 20
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 0.188 seconds.
+
+Files loaded:
+c1.net
+standard.bjt
+
